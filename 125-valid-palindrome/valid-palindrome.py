@@ -6,10 +6,8 @@ class Solution(object):
             if i.isalnum():
                 c=c+i
         
-        rev=""
         
-        for i in range(len(c)):
-            rev=c[::-1]
+        rev=c[::-1]
             
 
         if c==rev:
